@@ -16,3 +16,9 @@ export async function getJugadores() {
 
   return data
 }
+export function filtrarJugadoresPorPosicion(listaJugadores, posicion) {
+  if (!listaJugadores || !Array.isArray(listaJugadores)) return [];
+  if (!posicion || posicion === "Todos") return listaJugadores;
+  
+  return listaJugadores.filter(jugador => jugador.posicion === posicion);
+}
