@@ -1,46 +1,86 @@
-# Astro Starter Kit: Basics
+# TP2 Front
 
-```sh
-npm create astro@latest -- --template basics
+Aplicación web desarrollada para el TP2 y mejorada en el TP3 incorporando prácticas de DevOps, testing y CI/CD.
+
+## Integrantes
+
+- Federico Cohen Sabban
+- (Nombre de tu compañero)
+
+## Tecnologías utilizadas
+
+- Astro
+- JavaScript
+- Vitest
+- Playwright
+- ESLint
+- GitHub Actions
+- Vercel
+
+## Instalación
+
+Clonar el repositorio:
+
+```bash
+git clone https://github.com/Yuseeeee/Tp2-Front.git
+cd Tp2-Front
 ```
 
-> 🧑‍🚀 **Seasoned astronaut?** Delete this file. Have fun!
+Instalar dependencias:
 
-## 🚀 Project Structure
-
-Inside of your Astro project, you'll see the following folders and files:
-
-```text
-/
-├── public/
-│   └── favicon.svg
-├── src
-│   ├── assets
-│   │   └── astro.svg
-│   ├── components
-│   │   └── Welcome.astro
-│   ├── layouts
-│   │   └── Layout.astro
-│   └── pages
-│       └── index.astro
-└── package.json
+```bash
+npm install
 ```
 
-To learn more about the folder structure of an Astro project, refer to [our guide on project structure](https://docs.astro.build/en/basics/project-structure/).
+## Ejecutar el proyecto
 
-## 🧞 Commands
+```bash
+npm run dev
+```
 
-All commands are run from the root of the project, from a terminal:
+El proyecto estará disponible en `http://localhost:4321`.
 
-| Command                   | Action                                           |
-| :------------------------ | :----------------------------------------------- |
-| `npm install`             | Installs dependencies                            |
-| `npm run dev`             | Starts local dev server at `localhost:4321`      |
-| `npm run build`           | Build your production site to `./dist/`          |
-| `npm run preview`         | Preview your build locally, before deploying     |
-| `npm run astro ...`       | Run CLI commands like `astro add`, `astro check` |
-| `npm run astro -- --help` | Get help using the Astro CLI                     |
+## Ejecutar los tests
 
-## 👀 Want to learn more?
+Tests unitarios:
 
-Feel free to check [our documentation](https://docs.astro.build) or jump into our [Discord server](https://astro.build/chat).
+```bash
+npm test
+```
+
+Tests E2E:
+
+```bash
+npm run test:e2e
+```
+
+## Generar la versión de producción
+
+```bash
+npm run build
+```
+
+## Pipeline CI/CD
+
+El proyecto utiliza GitHub Actions para ejecutar automáticamente:
+
+- Lint
+- Tests unitarios
+- Tests E2E
+- Build
+- Deploy automático a Vercel (solo si todas las etapas anteriores finalizan correctamente)
+
+## Convención de ramas
+
+- `feature/nombre-feature`
+- `fix/nombre-bug`
+
+Todos los cambios se realizan mediante Pull Requests asociados a un Issue.
+
+## Producción
+
+**URL:** https://TU-PROYECTO.vercel.app
+
+## Calidad
+
+Las decisiones de testing, herramientas y pipeline se encuentran documentadas en el archivo `CALIDAD.md`.
